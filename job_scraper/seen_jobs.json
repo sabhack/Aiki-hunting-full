@@ -12833,6 +12833,1707 @@
    "fit": "MEDIUM",
    "first_seen": "2026-11-23",
    "status": "new"
+  },
+  "https://www.arbeitnow.ch/jobs/companies/topteam-engineering-gmbh/detailplaner-elektrotechnikin-leibstadt-141356": {
+   "title": "Detailplaner Elektrotechnik:in",
+   "company": "TopTeam Engineering GmbH",
+   "location": "Leibstadt",
+   "source": "Arbeitnow",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101": {
+   "title": "Full Stack Software Developer - React / Python / PostgreSQL",
+   "company": "Isar Aerospace",
+   "location": "Parsdorf, Bavaria, Germany",
+   "source": "ATS:IsarAerospace",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.glassdoor.com/job-listing/j?jl=1010334278883": {
+   "title": "Digital Factory Specialist (m/w/d) für Airbus",
+   "company": "Orizon GmbH",
+   "location": "Hamburg, Germany",
+   "source": "Glassdoor",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.glassdoor.com/job-listing/j?jl=1010161476271": {
+   "title": "PhD Position / Researcher (m/f/d) Computational Fluid Dynamics and Experimental Validation",
+   "company": "Universitätsklinikum Schleswig-Holstein",
+   "location": "Kiel, Germany",
+   "source": "Glassdoor",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.glassdoor.com/job-listing/j?jl=1010334275680": {
+   "title": "Research Scientist – Generative AI for Physical Systems (F/M/D)",
+   "company": "Siemens AG",
+   "location": "Munich, Germany",
+   "source": "Glassdoor",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=d50c2bd007a71332": {
+   "title": "End-of-Line Robotics Engineer",
+   "company": "CDDS AG",
+   "location": "8005 Zürich, ZH",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=7d45c38280e9e9b0": {
+   "title": "AI Robotics Engineer",
+   "company": "inspire AG",
+   "location": "Lugano, TI",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=d5e0ef644e99288e": {
+   "title": "2 Stellen - Wiss. Mitarbeiter*in (d/m/w)",
+   "company": "Technische Universität Berlin",
+   "location": "10623 Berlin",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=aee16d4d96020a0d": {
+   "title": "PhD Position / Researcher (m/f/d) Computational Fluid Dynamics and Experimental Validation",
+   "company": "UKSH - Universitätsklinikum Schleswig-Holstein",
+   "location": "24105 Kiel",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.indeed.com/viewjob?jk=a10d194c85ad4c8d": {
+   "title": "Robotics Perception Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Steiermark",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=439dff66d5af4bfa": {
+   "title": "Meister/Techniker als Servicemeister für Aufzüge (m/w/d) Neumünster",
+   "company": "Otis",
+   "location": "Neumünster",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=794a6e431b7ddde4": {
+   "title": "Software Provisioning and E/E Vehicle Integration Engineer (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "82205 Gilching",
+   "source": "Indeed",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=c1a142fb716f7a33": {
+   "title": "Computer Vision Engineer: Ground Truth Trajectory Reconstruction for In-Orbit Capture Demonstration",
+   "company": "emploi.epfl.ch",
+   "location": "Lausanne, VD",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=f015293c578c6b2d": {
+   "title": "Digital Factory Specialist - Industrial Flow Simulation (d/m/w)",
+   "company": "INTEC Group",
+   "location": "21129 Hamburg",
+   "source": "Indeed",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=e1122260ca2e5a5b": {
+   "title": "Research Scientist – Generative AI for Physical Systems (F/M/D)",
+   "company": "Siemens",
+   "location": "81739 München",
+   "source": "Indeed",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=e8f6d18b4d87bde7": {
+   "title": "Factory Layout Engineer (m/f/d) - Gigafactory Berlin-Brandenburg",
+   "company": "Tesla",
+   "location": "Grünheide (Mark)",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=49e55498ebda1172": {
+   "title": "Enterprise Data Architect Hands-On GenAI & Agentic Systems - Erlangen / Stuttgart - Germany (M/F/D)",
+   "company": "Infosys",
+   "location": "Stuttgart",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.indeed.com/viewjob?jk=167cb622fb942d7b": {
+   "title": "Robot Learning Research Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Steiermark",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=3675125824c727af": {
+   "title": "Research scientist (f_m_x) – Geothermal Reservoir Stimulation [english]",
+   "company": "GFZ Helmholtz-Zentrum für Geoforschung",
+   "location": "Potsdam",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=6a0aec9814f972ce": {
+   "title": "Responsable de magasin",
+   "company": "Promod",
+   "location": "1003 Lausanne, VD",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=e7968f033719c2f4": {
+   "title": "Embedded Firmware Engineer - Humanoid (human)",
+   "company": "Neura Robotics",
+   "location": "Zürich, ZH",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=2b6524bf3f5ff5cd": {
+   "title": "Product Engineer",
+   "company": "Vetaion GmbH",
+   "location": "85748 Garching bei München",
+   "source": "Indeed",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=c5a394d5d3e85a16": {
+   "title": "Robotics Engineer (m/w/d)",
+   "company": "Körber AG",
+   "location": "Grabs, SG",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.indeed.com/viewjob?jk=7f97840acb71a638": {
+   "title": "Full-Stack Software Engineer",
+   "company": "Laelaps AI",
+   "location": "Zürich, ZH",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.indeed.com/viewjob?jk=d95f61fd87cbccb5": {
+   "title": "Software Prototyping Engineer - N3XT (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "82205 Gilching",
+   "source": "Indeed",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/field-application-engineer-robotics-m-w-d-at-tekpoint-gmbh-4493003859?trk=public_jobs_topcard-title": {
+   "title": "Field / Application Engineer - Robotics (m/w/d)",
+   "company": "Tekpoint GmbH",
+   "location": "Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/machine-learning-engineer-at-safead-4495546255?trk=public_jobs_topcard-title": {
+   "title": "Machine Learning Engineer",
+   "company": "SafeAD",
+   "location": "Karlsruhe, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/flight-control-law-design-engineer-d-f-m-at-airbus-defence-and-space-4493478106?trk=public_jobs_topcard-title": {
+   "title": "Flight Control Law Design Engineer (d/f/m)",
+   "company": "Airbus Defence and Space",
+   "location": "Manching, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/entwicklungsingenieur-m-w-d-f%C3%BCr-flugregelung-at-diehl-defence-4492134795?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur (m/w/d) für Flugregelung",
+   "company": "Diehl Defence",
+   "location": "Röthenbach an der Pegnitz, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/aocs-gnc-engineer-m-w-d-at-akkodis-4495271508?trk=public_jobs_topcard-title": {
+   "title": "AOCS/GNC Engineer (m/w/d)",
+   "company": "Akkodis",
+   "location": "Bodenseekreis, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/solutions-deployment-engineer-m-f-d-at-driveblocks-4492644378?trk=public_jobs_topcard-title": {
+   "title": "Solutions & Deployment Engineer (m/f/d)",
+   "company": "driveblocks",
+   "location": "Munich, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/forward-deployed-ai-engineer-all-genders-at-agile-robots-se-4492606874?trk=public_jobs_topcard-title": {
+   "title": "Forward Deployed AI Engineer (all genders)",
+   "company": "Agile Robots SE",
+   "location": "Munich, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/gnc-engineer-m-f-d-at-hyimpulse-4492645072?trk=public_jobs_topcard-title": {
+   "title": "GNC Engineer (m/f/d)",
+   "company": "HyImpulse",
+   "location": "Neuenstadt am Kocher, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/flight-control-gnc-engineer-at-neoterra-talent-4495028327?trk=public_jobs_topcard-title": {
+   "title": "Flight Control & GNC Engineer",
+   "company": "Neoterra Talent",
+   "location": "Munich, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/technical-salesperson-%E2%80%93-robotics-automation-m-f-d-at-lemvos-robotics-4493094659?trk=public_jobs_topcard-title": {
+   "title": "Technical Salesperson – Robotics & Automation (m/f/d)",
+   "company": "Lemvos Robotics",
+   "location": "Augsburg, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/mechatronics-development-engineer-m-f-d-at-ease-4493038892?trk=public_jobs_topcard-title": {
+   "title": "Mechatronics Development Engineer (m/f/d)",
+   "company": "EASE",
+   "location": "Garching, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/application-engineer-at-rise-technical-4493021872?trk=public_jobs_topcard-title": {
+   "title": "Application Engineer",
+   "company": "Rise Technical",
+   "location": "Augsburg, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/system-simulation-engineer-all-gender-at-alten-4474818372?trk=public_jobs_topcard-title": {
+   "title": "System Simulation Engineer (all gender)",
+   "company": "ALTEN",
+   "location": "Kaufering, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/vehicle-dynamics-und-controls-engineer-nutzfahrzeuge-%E2%80%93-matlab-simulink-at-teoresi-group-4493406681?trk=public_jobs_topcard-title": {
+   "title": "Vehicle Dynamics und Controls Engineer (Nutzfahrzeuge) – MATLAB/Simulink",
+   "company": "Teoresi Group",
+   "location": "Ulm, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/mechatronics-development-engineer-at-naxcon-group-4495867955?trk=public_jobs_topcard-title": {
+   "title": "Mechatronics Development Engineer",
+   "company": "NAXCON GROUP",
+   "location": "Oberkochen, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/robotics-simulation-engineer-at-node-robotics-4494343159?trk=public_jobs_topcard-title": {
+   "title": "Robotics Simulation Engineer",
+   "company": "NODE Robotics",
+   "location": "Stuttgart, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/locomotion-whole-body-control-engineer-human-at-neura-robotics-4422949629?trk=public_jobs_topcard-title": {
+   "title": "Locomotion & Whole-Body Control Engineer (human)",
+   "company": "NEURA Robotics",
+   "location": "Riederich, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/ingenieur-in-w-m-d-dynamische-und-reaktive-robotermanipulation-at-german-aerospace-center-dlr-4492947742?trk=public_jobs_topcard-title": {
+   "title": "Ingenieur/in (w/m/d) - Dynamische und reaktive Robotermanipulation",
+   "company": "German Aerospace Center (DLR)",
+   "location": "Oberpfaffenhofen, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/engineer-f-m-x-dynamic-and-reactive-robotic-manipulation-at-german-aerospace-center-dlr-4492955102?trk=public_jobs_topcard-title": {
+   "title": "Engineer (f/m/x) - Dynamic and reactive robotic manipulation",
+   "company": "German Aerospace Center (DLR)",
+   "location": "Oberpfaffenhofen, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/computer-vision-engineer-robotics-ai-at-coera-4493431236?trk=public_jobs_topcard-title": {
+   "title": "Computer Vision Engineer - Robotics & AI",
+   "company": "coera",
+   "location": "Berlin, Berlin, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/associate-account-executive-%E2%80%93-robotics-ai-m-w-d-at-roboservice-4493651377?trk=public_jobs_topcard-title": {
+   "title": "Associate Account Executive – Robotics & AI (m/w/d)",
+   "company": "RoboService",
+   "location": "Berlin, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/ai-research-engineer-reinforcement-learning-at-helsing-4486602277?trk=public_jobs_topcard-title": {
+   "title": "AI Research Engineer - Reinforcement Learning",
+   "company": "Helsing",
+   "location": "Berlin, Berlin, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/entwicklungsingenieur-in-robotik-und-anlagen-m-w-d-at-testa-motari-automotive-gmbh-4495516929?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur/in Robotik und Anlagen (m/w/d)",
+   "company": "TESTA MOTARI Automotive GmbH",
+   "location": "Johanngeorgenstadt, Saxony, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/technical-support-consultant-gn-at-instaffo-4478502284?trk=public_jobs_topcard-title": {
+   "title": "Technical Support Consultant (gn)",
+   "company": "Instaffo",
+   "location": "Dresden, Saxony, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/field-operations-associate-at-humanoid-4486925517?trk=public_jobs_topcard-title": {
+   "title": "Field Operations Associate",
+   "company": "Humanoid",
+   "location": "Schweinfurt, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/drone-prototyping-engineer-gn-%40-autonomous-drones-venture-dresden-at-atlantic-4494637629?trk=public_jobs_topcard-title": {
+   "title": "Drone Prototyping Engineer (gn) @ Autonomous Drones Venture, Dresden",
+   "company": "Atlantic",
+   "location": "Dresden, Saxony, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/forward-deployed-engineer-at-auterion-4454784880?trk=public_jobs_topcard-title": {
+   "title": "Forward Deployed Engineer",
+   "company": "Auterion",
+   "location": "Munich, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/ingenieur-gn-bildverarbeitung-und-automatisierungstechnik-at-3d-aero-gmbh-4494200024?trk=public_jobs_topcard-title": {
+   "title": "Ingenieur (gn) Bildverarbeitung und Automatisierungstechnik",
+   "company": "3D.aero GmbH",
+   "location": "Hamburg, Hamburg, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/entwicklungsingenieur-robotaxis-m-w-d-hardware-sensorik-adas-ad-at-prognum-automotive-gmbh-4493990895?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur Robotaxis (m/w/d) Hardware & Sensorik ADAS / AD",
+   "company": "prognum Automotive GmbH",
+   "location": "Stuttgart, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/robotics-software-engineer-motion-control-m-w-d-at-d%C3%B6gel-gmbh-4495509402?trk=public_jobs_topcard-title": {
+   "title": "Robotics Software Engineer: Motion Control (m/w/d)",
+   "company": "Dögel GmbH",
+   "location": "Kabelsketal, Saxony-Anhalt, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/softwarearchitekt-humanoid-robotics-m-w-d-at-brose-group-4471885577?trk=public_jobs_topcard-title": {
+   "title": "Softwarearchitekt Humanoid Robotics (m/w/d)",
+   "company": "Brose Group",
+   "location": "Bamberg, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/produktentwicklungsingenieur-fahrzeugsysteme-m-w-d-at-bertrandt-group-4493753615?trk=public_jobs_topcard-title": {
+   "title": "Produktentwicklungsingenieur Fahrzeugsysteme (m/w/d)",
+   "company": "Bertrandt Group",
+   "location": "Neuenstein, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/junior-consultant-digital-twins-ai-m-w-d-f%C3%BCr-logistik-und-produktion-at-logivations-4493440424?trk=public_jobs_topcard-title": {
+   "title": "(JUNIOR) CONSULTANT -  DIGITAL TWINS & AI (M/W/D) für Logistik und Produktion",
+   "company": "Logivations",
+   "location": "Munich, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/embedded-softwareentwickler-echtzeitsysteme-defence-m-w-d-at-ep-group-4496011037?trk=public_jobs_topcard-title": {
+   "title": "Embedded Softwareentwickler Echtzeitsysteme Defence (m/w/d)",
+   "company": "ep group",
+   "location": "Wedel, Schleswig-Holstein, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/postdoc-agentic-al-for-self-driving-labs-in-materials-science-at-helmholtz-zentrum-hereon-4495094033?trk=public_jobs_topcard-title": {
+   "title": "Postdoc: Agentic Al for Self-Driving Labs in Materials Science",
+   "company": "Helmholtz-Zentrum Hereon",
+   "location": "Geesthacht, Schleswig-Holstein, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/smart-factory-engineer-w-m-d-at-headmatch-4493785715?trk=public_jobs_topcard-title": {
+   "title": "Smart Factory Engineer (w/m/d)",
+   "company": "HEADMATCH",
+   "location": "Berlin, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/sps-softwareentwickler-m-w-d-rockwell-automation-at-syntegon-4495093650?trk=public_jobs_topcard-title": {
+   "title": "SPS-Softwareentwickler (m/w/d) Rockwell Automation",
+   "company": "Syntegon",
+   "location": "Crailsheim, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/entwicklungsingenieur-embedded-software-at-valentum-engineering-gmbh-4495077912?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur* Embedded Software",
+   "company": "Valentum Engineering GmbH",
+   "location": "Memmingen, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/entwicklungsingenieur-m-w-d-at-knds-deutschland-4486197269?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur (m/w/d)",
+   "company": "KNDS Deutschland",
+   "location": "Kassel, Hesse, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/mechatroniker-techniker-prototyping-m-w-d-at-leoni-germany-4494786719?trk=public_jobs_topcard-title": {
+   "title": "Mechatroniker / Techniker Prototyping (m/w/d)",
+   "company": "LEONI Germany",
+   "location": "Kitzingen, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/manufacturing-technology-engineer-f-m-d-at-munich-electrification-4414343594?trk=public_jobs_topcard-title": {
+   "title": "Manufacturing Technology Engineer (f/m/d)",
+   "company": "Munich Electrification",
+   "location": "Munich, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/system-engineer-flight-controls-m-w-d-at-aip-services-gmbh-4494757767?trk=public_jobs_topcard-title": {
+   "title": "System Engineer Flight Controls (m/w/d)",
+   "company": "AIP SERVICES GmbH",
+   "location": "Wessling, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/dh-student-mechatronik-m-w-d-at-leuco-group-4495384881?trk=public_jobs_topcard-title": {
+   "title": "DH-Student Mechatronik (m/w/d)",
+   "company": "LEUCO GROUP",
+   "location": "Horb am Neckar, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/reinforcement-learning-engineer-at-neuralagent-4493614955?trk=public_jobs_topcard-title": {
+   "title": "Reinforcement Learning Engineer",
+   "company": "NeuralAgent",
+   "location": "Gauting, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/wissenschaftlicher-mitarbeiter-doktorand-experimentelles-vasometabolic-engineering-und-robotik-%E2%80%93-erc-starting-grant-areteos-m-w-d-at-universit%C3%A4tsklinikum-erlangen-4494374826?trk=public_jobs_topcard-title": {
+   "title": "Wissenschaftlicher Mitarbeiter / Doktorand Experimentelles Vasometabolic Engineering und Robotik – ERC Starting Grant ARETEOS (m/w/d)",
+   "company": "Universitätsklinikum Erlangen",
+   "location": "Erlangen, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/ingenieur-in-w-m-d-sdr-prototypen-entwicklung-f%C3%BCr-funk-und-%C3%BCberwachungssysteme-at-german-aerospace-center-dlr-4493614943?trk=public_jobs_topcard-title": {
+   "title": "Ingenieur/in (w/m/d) - SDR Prototypen Entwicklung für Funk- und Überwachungssysteme",
+   "company": "German Aerospace Center (DLR)",
+   "location": "Oberpfaffenhofen, Bavaria, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/mechanism-drive-electronics-mde-system-engineer-m-f-d-space-systems-at-the-ct-engineering-group-4495810691?trk=public_jobs_topcard-title": {
+   "title": "Mechanism Drive Electronics (MDE) System Engineer (m/f/d) - Space Systems",
+   "company": "THE CT ENGINEERING GROUP",
+   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/entwicklungsingenieur-maschinenbau-%E2%80%93-produktentwicklung-konstruktion-m-w-d-at-apriori-business-solutions-ag-4492692141?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur Maschinenbau – Produktentwicklung & Konstruktion (m/w/d)",
+   "company": "APRIORI - business solutions AG",
+   "location": "Meckenbeuren, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://de.linkedin.com/jobs/view/product-engineer-ii-3d-reality-mapping-m-f-d-at-esri-4417024578?trk=public_jobs_topcard-title": {
+   "title": "Product Engineer II - 3D Reality Mapping (m/f/d)",
+   "company": "Esri",
+   "location": "Stuttgart, Baden-Württemberg, Germany",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/solution-designer-m-w-d-at-linde-material-handling-4476683227?trk=public_jobs_topcard-title": {
+   "title": "Solution Designer (m/w/d)",
+   "company": "Linde Material Handling",
+   "location": "Linz, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/solution-designer-m-w-d-at-linde-material-handling-4476679315?trk=public_jobs_topcard-title": {
+   "title": "Solution Designer (m/w/d)",
+   "company": "Linde Material Handling",
+   "location": "Wiener Neudorf, Lower Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/solution-designer-m-w-d-at-linde-material-handling-austria-4478797049?trk=public_jobs_topcard-title": {
+   "title": "Solution Designer (m/w/d)",
+   "company": "Linde Material Handling Austria",
+   "location": "Linz, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/solution-developer-m-f-d-at-tgw-logistics-4493801809?trk=public_jobs_topcard-title": {
+   "title": "Solution Developer (M/F/D)*",
+   "company": "TGW Logistics",
+   "location": "Marchtrenk, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/da-vinci-clinical-territory-associate-m-f-d-at-intuitive-4493699585?trk=public_jobs_topcard-title": {
+   "title": "da Vinci Clinical Territory Associate (m/f/d)",
+   "company": "Intuitive",
+   "location": "Graz, Styria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/supplier-lifecycle-specialist-m-f-d-at-brp-rotax-4459277831?trk=public_jobs_topcard-title": {
+   "title": "Supplier Lifecycle Specialist (m/f/d)",
+   "company": "BRP-Rotax",
+   "location": "Gunskirchen, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/product-owner-m-w-d-at-agilox-4493847182?trk=public_jobs_topcard-title": {
+   "title": "Product Owner (m/w/d)",
+   "company": "AGILOX",
+   "location": "Neukirchen bei Lambach, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/sales-support-specialist-at-abb-4490356814?trk=public_jobs_topcard-title": {
+   "title": "Sales Support Specialist",
+   "company": "ABB",
+   "location": "Wiener Neudorf, Lower Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/supplier-lifecycle-specialist-m-w-d-at-brp-rotax-4461545940?trk=public_jobs_topcard-title": {
+   "title": "Supplier Lifecycle Specialist (m/w/d)",
+   "company": "BRP-Rotax",
+   "location": "Gunskirchen, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/software-engineer-c%2B%2B-all-genders-at-schiebel-4495842046?trk=public_jobs_topcard-title": {
+   "title": "Software Engineer C++ (all genders)",
+   "company": "Schiebel",
+   "location": "Vienna, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/universit%C3%A4ts-projektassist-in-phd-position-m-w-d-am-institut-f%C3%BCr-technische-logistik-at-technische-universit%C3%A4t-graz-4495086263?trk=public_jobs_topcard-title": {
+   "title": "Universitäts-Projektassist:in / PhD Position (m/w/d) am Institut für Technische Logistik",
+   "company": "Technische Universität Graz",
+   "location": "Graz, Styria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/robotics-perception-engineer-f-m-x-at-rosendahl-nextrom-gmbh-4493898848?trk=public_jobs_topcard-title": {
+   "title": "Robotics Perception Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Pischelsdorf in der Steiermark, Styria, Austria",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/embedded-software-developer-flight-software-at-io-associates-4494120023?trk=public_jobs_topcard-title": {
+   "title": "Embedded Software Developer - Flight Software",
+   "company": "iO Associates",
+   "location": "Innere Stadt, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/mechanical-engineer-r-d-medical-devices-m-f-d-at-x-therma-gmbh-4494275327?trk=public_jobs_topcard-title": {
+   "title": "Mechanical Engineer R&D Medical Devices (m/f/d)",
+   "company": "X-Therma GmbH",
+   "location": "Innsbruck, Tyrol, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/anwendungsingenieur-m-w-d-kochfeldabzugssysteme-at-bora-4486754387?trk=public_jobs_topcard-title": {
+   "title": "Anwendungsingenieur (m/w/d) Kochfeldabzugssysteme",
+   "company": "BORA",
+   "location": "Tyrol, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/technical-expert-automation-engineering-f-m-d-at-abb-4494110486?trk=public_jobs_topcard-title": {
+   "title": "Technical Expert Automation Engineering (f/m/d)",
+   "company": "ABB",
+   "location": "Eggelsberg, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/mechanism-design-engineer-for-latch-system-m-f-d-freelance-at-computer-futures-4495292618?trk=public_jobs_topcard-title": {
+   "title": "Mechanism Design Engineer for Latch-System (m/f/d) / Freelance",
+   "company": "Computer Futures",
+   "location": "Vienna, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/entwickler-elektrik-steuerung-m-w-d-at-contilox-gmbh-4488920565?trk=public_jobs_topcard-title": {
+   "title": "Entwickler Elektrik/Steuerung (m/w/d)",
+   "company": "CONTILOX GmbH",
+   "location": "Schlatt, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/r-d-hardware-developer-power-electronics-f-m-d-for-mechatronic-systems-at-abb-4494659432?trk=public_jobs_topcard-title": {
+   "title": "R&D Hardware Developer Power Electronics (f/m/d) for Mechatronic Systems",
+   "company": "ABB",
+   "location": "Eggelsberg, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/nvh-powertrain-development-engineer-m-f-d-at-brp-rotax-4477005194?trk=public_jobs_topcard-title": {
+   "title": "NVH/Powertrain Development Engineer (m/f/d)",
+   "company": "BRP-Rotax",
+   "location": "Gunskirchen, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/r-d-engineer-f-m-d-or-product-development-engineer-f-m-d-at-siemens-energy-4495029131?trk=public_jobs_topcard-title": {
+   "title": "R&D Engineer (f/m/d) or Product Development Engineer (f/m/d)",
+   "company": "Siemens Energy",
+   "location": "Weiz, Styria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/studentische-anstellung-im-bereich-automatisierung-ki-w-m-d-20-stunden-at-knorr-bremse-ag-4494326430?trk=public_jobs_topcard-title": {
+   "title": "Studentische Anstellung im Bereich Automatisierung & KI (w/m/d) - 20 Stunden",
+   "company": "Knorr-Bremse AG",
+   "location": "Mödling, Lower Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/junior-research-engineer-w-m-d-modellierung-und-simulation-des-stromsystems-der-zukunft-at-ait-austrian-institute-of-technology-4495019460?trk=public_jobs_topcard-title": {
+   "title": "Junior Research Engineer (w/m/d) Modellierung und Simulation des Stromsystems der Zukunft",
+   "company": "AIT Austrian Institute of Technology",
+   "location": "Vienna, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/studentische-anstellung-im-bereich-magnetschienenbremsen-w-m-d-20-stunden-at-knorr-bremse-ag-4494317830?trk=public_jobs_topcard-title": {
+   "title": "Studentische Anstellung im Bereich Magnetschienenbremsen (w/m/d) - 20 Stunden",
+   "company": "Knorr-Bremse AG",
+   "location": "Mödling, Lower Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/mechanical-engineer-all-genders-at-lam-research-4460210562?trk=public_jobs_topcard-title": {
+   "title": "Mechanical Engineer (all genders)",
+   "company": "Lam Research",
+   "location": "Villach, Carinthia, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/robot-learning-research-engineer-f-m-x-at-rosendahl-nextrom-gmbh-4494208456?trk=public_jobs_topcard-title": {
+   "title": "Robot Learning Research Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Pischelsdorf in der Steiermark, Styria, Austria",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/studentische-anstellung-im-bereich-entwicklung-energiespeicher-f%C3%BCr-bremssysteme-w-m-d-20-stunden-at-knorr-bremse-ag-4495017127?trk=public_jobs_topcard-title": {
+   "title": "Studentische Anstellung im Bereich Entwicklung Energiespeicher für Bremssysteme (w/m/d) - 20 Stunden",
+   "company": "Knorr-Bremse AG",
+   "location": "Mödling, Lower Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/mechanical-design-engineer-m-f-d-at-qtlabs-quantum-technology-laboratories-gmbh-4480355940?trk=public_jobs_topcard-title": {
+   "title": "Mechanical Design Engineer (m/f/d)",
+   "company": "qtlabs - Quantum Technology Laboratories GmbH",
+   "location": "Vienna, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/apprentice-trainer-controls-m-f-d-at-tgw-logistics-4439253169?trk=public_jobs_topcard-title": {
+   "title": "Apprentice Trainer Controls (M/F/D)*",
+   "company": "TGW Logistics",
+   "location": "Wels, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/technical-sales-specialist-infrastructure-and-bim-dach-at-autodesk-4494916055?trk=public_jobs_topcard-title": {
+   "title": "Technical Sales Specialist - Infrastructure and BIM  |  DACH",
+   "company": "Autodesk",
+   "location": "Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/electronics-system-engineer-all-genders-at-beyond-gravity-4480557334?trk=public_jobs_topcard-title": {
+   "title": "Electronics System Engineer (all genders)",
+   "company": "Beyond Gravity",
+   "location": "Vienna, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/forward-deployed-ai-engineer-germany-austria-bcg-x-at-bcg-x-4424676643?trk=public_jobs_topcard-title": {
+   "title": "Forward Deployed AI Engineer, Germany & Austria - BCG X",
+   "company": "BCG X",
+   "location": "Vienna, Vienna, Austria",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://at.linkedin.com/jobs/view/r-d-engineer-f-m-d-or-product-development-engineer-f-m-d-at-siemens-energy-4495014707?trk=public_jobs_topcard-title": {
+   "title": "R&D Engineer (f/m/d) or Product Development Engineer (f/m/d)",
+   "company": "Siemens Energy",
+   "location": "Linz, Upper Austria, Austria",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/deployment-engineer-at-flink-robotics-4493969909?trk=public_jobs_topcard-title": {
+   "title": "Deployment Engineer",
+   "company": "Flink Robotics",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/production-calibration-technician-at-gravis-robotics-4495543309?trk=public_jobs_topcard-title": {
+   "title": "Production Calibration Technician",
+   "company": "Gravis Robotics",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/end-of-line-robotics-engineer-at-cdds-4495822449?trk=public_jobs_topcard-title": {
+   "title": "End-of-Line Robotics Engineer",
+   "company": "CDDS",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/ing%C3%A9nieur-constructeur-%E2%80%93-machines-automation-at-finders-sa-4493437882?trk=public_jobs_topcard-title": {
+   "title": "Ingénieur Constructeur – Machines & Automation",
+   "company": "Finders SA",
+   "location": "Porrentruy, Jura, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/medical-research-software-engineer-80-100-%25-w-m-d-at-hamilton-medical-4494324977?trk=public_jobs_topcard-title": {
+   "title": "Medical Research Software Engineer 80 - 100 % (w/m/d)",
+   "company": "Hamilton Medical",
+   "location": "Domat/Ems, Graubünden, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/system-engineer-80-100-%25-w-m-d-at-hamilton-4468915083?trk=public_jobs_topcard-title": {
+   "title": "System Engineer 80 - 100 % (w/m/d)",
+   "company": "Hamilton",
+   "location": "Domat/Ems, Graubünden, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/sp%C3%A9cialiste-en-simulations-num%C3%A9riques-le-sentier-at-blancpain-4493886045?trk=public_jobs_topcard-title": {
+   "title": "Spécialiste en Simulations Numériques (Le Sentier)",
+   "company": "Blancpain",
+   "location": "Le Chenit, Vaud, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/system-engineer-humanoid-human-at-neura-robotics-4450639129?trk=public_jobs_topcard-title": {
+   "title": "System Engineer - Humanoid (human)",
+   "company": "NEURA Robotics",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/electronics-engineer-r-d-%E2%80%93-industrielle-ger%C3%A4te-at-helbling-technik-4484689561?trk=public_jobs_topcard-title": {
+   "title": "Electronics Engineer (R&D) – Industrielle Geräte",
+   "company": "Helbling Technik",
+   "location": "Wil, St Gallen, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/superconducting-magnet-engineer-te-msc-lmf-2026-179-grap-at-cern-4495074897?trk=public_jobs_topcard-title": {
+   "title": "Superconducting Magnet Engineer (TE-MSC-LMF-2026-179-GRAP)",
+   "company": "CERN",
+   "location": "Geneva, Geneva, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/mechatronics-embedded-systems-engineer-at-michael-page-4493670323?trk=public_jobs_topcard-title": {
+   "title": "Mechatronics & Embedded Systems Engineer",
+   "company": "Michael Page",
+   "location": "Lausanne, Vaud, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/r-d-engineer-at-imi-4486847616?trk=public_jobs_topcard-title": {
+   "title": "R&D Engineer",
+   "company": "IMI",
+   "location": "Palézieux-Gare, Vaud, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/concepteur-constructeur-innovation-at-jaeger-lecoultre-4494909524?trk=public_jobs_topcard-title": {
+   "title": "Concepteur Constructeur Innovation",
+   "company": "Jaeger-LeCoultre",
+   "location": "Le Sentier, Vaud, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/engineer-for-power-electronics-at-agap2-switzerland-4492681872?trk=public_jobs_topcard-title": {
+   "title": "Engineer for Power Electronics",
+   "company": "agap2 Switzerland",
+   "location": "Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/robotics-systems-engineer-mechanical-at-anybotics-4493697261?trk=public_jobs_topcard-title": {
+   "title": "Robotics Systems Engineer (Mechanical)",
+   "company": "ANYbotics",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/mechanical-engineer-structural-design-rivr-at-rivr-4487296458?trk=public_jobs_topcard-title": {
+   "title": "Mechanical Engineer - Structural Design , RIVR",
+   "company": "RIVR",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/mechanical-engineer-rivr-at-rivr-4487282864?trk=public_jobs_topcard-title": {
+   "title": "Mechanical Engineer, RIVR",
+   "company": "RIVR",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/ai-robotics-engineer-at-inspire-ag-4495318359?trk=public_jobs_topcard-title": {
+   "title": "AI Robotics Engineer",
+   "company": "inspire AG",
+   "location": "Lugano, Ticino, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/stage-r-i-optimisation-de-la-cin%C3%A9matique-d%C3%A9couplage-m%C3%A9canique-d%E2%80%99un-calibre-quartz-at-richemont-4469489430?trk=public_jobs_topcard-title": {
+   "title": "Stage R&I - Optimisation de la cinématique & découplage mécanique d’un calibre Quartz",
+   "company": "Richemont",
+   "location": "Buttes, Neuchâtel, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/electrical-engineer-m-w-d-at-brooks-automation-4485020511?trk=public_jobs_topcard-title": {
+   "title": "Electrical Engineer (m/w/d)",
+   "company": "Brooks Automation",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/digital-signal-processing-engineer-at-destinus-4494491676?trk=public_jobs_topcard-title": {
+   "title": "Digital Signal Processing Engineer",
+   "company": "Destinus",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/ing%C3%A9nieur-e-d%C3%A9veloppement-en-vision-industrielle-80-100%25-sur-site-at-eta-sa-manufacture-horlog%C3%A8re-suisse-4493884044?trk=public_jobs_topcard-title": {
+   "title": "INGÉNIEUR/E DÉVELOPPEMENT EN VISION INDUSTRIELLE 80-100% - sur site",
+   "company": "ETA SA Manufacture Horlogère Suisse",
+   "location": "Grenchen, Solothurn, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/ai-engineer-rl-manipulation-rivr-at-rivr-4487501228?trk=public_jobs_topcard-title": {
+   "title": "AI Engineer - RL Manipulation, RIVR",
+   "company": "RIVR",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/process-engineer-r-d-in-process-control-and-development-at-kanadevia-inova-4494112234?trk=public_jobs_topcard-title": {
+   "title": "Process Engineer R&D (in Process Control and Development)",
+   "company": "Kanadevia Inova",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/elektroingenieur-mit-fachlicher-f%C3%BChrungsverantwortung-m-w-d-at-nietlispach-unternehmensberatung-ag-4489038540?trk=public_jobs_topcard-title": {
+   "title": "Elektroingenieur mit fachlicher Führungsverantwortung (m/w/d)",
+   "company": "Nietlispach Unternehmensberatung AG",
+   "location": "Sirnach, Thurgau, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/projektleiter-robotik-automatisierte-fertigung-m-w-%E2%80%93-80%E2%80%93100-%25-at-yellowshark%C2%AE-ag-4493048812?trk=public_jobs_topcard-title": {
+   "title": "Projektleiter Robotik & automatisierte Fertigung (m/w) – 80–100 %",
+   "company": "yellowshark® AG",
+   "location": "Lucerne, Lucerne, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/entwicklungsingenieur-elektronik-embedded-systems-80%E2%80%93100-%25-m-w-at-yellowshark%C2%AE-ag-4492643050?trk=public_jobs_topcard-title": {
+   "title": "Entwicklungsingenieur Elektronik / Embedded Systems 80–100 % (m/w)",
+   "company": "yellowshark® AG",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/heavy-duty-automation-engineer-at-harmattan-ai-4494427991?trk=public_jobs_topcard-title": {
+   "title": "Heavy- Duty Automation Engineer",
+   "company": "Harmattan AI",
+   "location": "Lausanne, Vaud, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/aerospace-systems-engineer-at-alten-4378192634?trk=public_jobs_topcard-title": {
+   "title": "Aerospace Systems Engineer",
+   "company": "ALTEN",
+   "location": "Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/ing%C3%A9nieur-e-d%C3%A9veloppement-en-robotique-80-100%25-sur-site-at-eta-sa-manufacture-horlog%C3%A8re-suisse-4493867937?trk=public_jobs_topcard-title": {
+   "title": "INGÉNIEUR/E DÉVELOPPEMENT EN ROBOTIQUE 80-100% - sur site",
+   "company": "ETA SA Manufacture Horlogère Suisse",
+   "location": "Grenchen, Solothurn, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/train-control-engineer-at-teoresi-group-4425797763?trk=public_jobs_topcard-title": {
+   "title": "Train Control Engineer",
+   "company": "Teoresi Group",
+   "location": "Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/systemtechnik-ingenieur-in-fahrsimulationen-und-visuelle-anwendungen-%E2%80%93-st-margrethen-at-stadler-4489008578?trk=public_jobs_topcard-title": {
+   "title": "Systemtechnik-Ingenieur:in Fahrsimulationen und visuelle Anwendungen – St. Margrethen",
+   "company": "Stadler",
+   "location": "St Margrethen, St Gallen, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/softwareentwickler-sps-steuerung-80%E2%80%93100-%25-m-w-at-yellowshark%C2%AE-ag-4478203604?trk=public_jobs_topcard-title": {
+   "title": "Softwareentwickler SPS-Steuerung (80–100 %) (m/w)",
+   "company": "yellowshark® AG",
+   "location": "Winkeln, St Gallen, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/ing%C3%A9nieur-automation-h-f-d-100%25-at-jobcourier-ch-4495385780?trk=public_jobs_topcard-title": {
+   "title": "Ingénieur automation (H/F/D) 100%",
+   "company": "jobcourier.ch",
+   "location": "Delémont, Jura, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/mechanical-engineer-%E2%80%93-automation-equipment-at-sensirion-4495299021?trk=public_jobs_topcard-title": {
+   "title": "Mechanical Engineer – Automation Equipment",
+   "company": "Sensirion",
+   "location": "Stäfa, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/field-service-engineer-zurich-m-f-d-at-tld-robotics-4493430689?trk=public_jobs_topcard-title": {
+   "title": "Field Service Engineer - Zurich (M/F/D)",
+   "company": "TLD Robotics",
+   "location": "Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/strategischer-eink%C3%A4ufer-holzbranche-100%25-m-w-d-at-rocken%C2%AE-4495335231?trk=public_jobs_topcard-title": {
+   "title": "Strategischer Einkäufer Holzbranche 100% (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/vertriebsingenieur-robotics-m-w-d-at-rohde-schwarz-4494982860?trk=public_jobs_topcard-title": {
+   "title": "Vertriebsingenieur Robotics (m/w/d)",
+   "company": "Rohde & Schwarz",
+   "location": "Ittigen, Berne, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/sales-support-robotics-m-w-d-at-g%C3%BCdel-group-4495895273?trk=public_jobs_topcard-title": {
+   "title": "Sales Support Robotics (m/w/d)",
+   "company": "Güdel Group",
+   "location": "Langenthal, Berne, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/talent-pool-product-specialist-m-w-d-deutschschweiz-at-stryker-4494956948?trk=public_jobs_topcard-title": {
+   "title": "Talent Pool: Product Specialist (m/w/d) Deutschschweiz",
+   "company": "Stryker",
+   "location": "Lucerne, Lucerne, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/gnc-engineer-reinforcement-learning-at-harmattan-ai-4495843371?trk=public_jobs_topcard-title": {
+   "title": "GNC Engineer - Reinforcement Learning",
+   "company": "Harmattan AI",
+   "location": "Lausanne, Vaud, Switzerland",
+   "source": "LinkedIn",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/talent-pool-product-specialist-m-w-d-deutschschweiz-at-stryker-4494975197?trk=public_jobs_topcard-title": {
+   "title": "Talent Pool: Product Specialist (m/w/d) Deutschschweiz",
+   "company": "Stryker",
+   "location": "Basel, Basel, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/forward-deployed-engineer-at-sizeless-4493054340?trk=public_jobs_topcard-title": {
+   "title": "Forward Deployed Engineer",
+   "company": "sizeless",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://ch.linkedin.com/jobs/view/post-dottorando-a-in-gestione-del-suolo-e-impatti-sulle-funzioni-del-suolo-at-agroscope-4495050051?trk=public_jobs_topcard-title": {
+   "title": "Post-dottorando/a in gestione del suolo e impatti sulle funzioni del suolo",
+   "company": "Agroscope",
+   "location": "Zurich, Zurich, Switzerland",
+   "source": "LinkedIn",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Software-KI-Sensor-Robotics-Engineers-Hamburg-m-w-d-Hamburg-HECKLER-KOCH-GmbH--14790803-inline.html?rltr=2_2_25_seorl_m_0_0_0_0_0_0": {
+   "title": "Software / KI / Sensor / Robotics Engineers - Hamburg (m/w/d)",
+   "company": "HECKLER & KOCH GmbH",
+   "location": "Hamburg",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Development-Engineer-Mechatronics-and-Qualification-m-f-x-Oberkochen-bei-Ulm-ZEISS--14794794-inline.html?rltr=1_1_25_seorl_m_0_0_0_0_0_0": {
+   "title": "Development Engineer Mechatronics and Qualification (m/f/x)",
+   "company": "ZEISS",
+   "location": "Oberkochen (bei Ulm)",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Specialist-Program-Defense-Simulation-Engineer-Simulationsingenieur-m-w-d-Vaihingen-an-der-Enz-bei-Stuttgart-KREMPEL-GmbH--14796036-inline.html?rltr=6_6_25_seorl_m_0_0_0_0_1_0": {
+   "title": "Specialist Program Defense Simulation Engineer / Simulationsingenieur (m/w/d)",
+   "company": "KREMPEL GmbH",
+   "location": "Vaihingen an der Enz bei Stuttgart",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Entwicklungsingenieur-m-w-d-im-Bereich-Robotik-fr-unbemannte-Landsysteme-berlingen-am-Bodensee-Diehl-Defence-GmbH-Co-KG--14799450-inline.html?rltr=10_10_25_seorl_m_0_0_0_0_0_0": {
+   "title": "Entwicklungsingenieur (m/w/d) im Bereich Robotik für unbemannte Landsysteme",
+   "company": "Diehl Defence GmbH & Co. KG",
+   "location": "Überlingen am Bodensee",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Technical-Support-Robotics-w-m-d-Neckarsulm-bei-Heilbronn-Hofmann-Frdertechnik-GmbH--14731301-inline.html?rltr=11_11_25_seorl_m_0_0_0_0_1_0": {
+   "title": "Technical Support Robotics (w/m/d)",
+   "company": "Hofmann Fördertechnik GmbH",
+   "location": "Neckarsulm bei Heilbronn",
+   "source": "Stepstone",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Systemingenieur-Humanoid-Robotics-m-w-d-Bamberg-Brose-Fahrzeugteile-SE-Co-KG-Coburg--14556922-inline.html?rltr=12_12_25_seorl_m_0_0_0_0_1_0": {
+   "title": "Systemingenieur Humanoid Robotics (m/w/d)",
+   "company": "Brose Fahrzeugteile SE & Co. KG, Coburg",
+   "location": "Bamberg",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--RPA-Entwickler-m-w-d-Robotic-Process-Automation-RPA-Hamburg-ADS-Allgemeine-Deutsche-Steuerberatungsgesellschaft-mbH--14741883-inline.html?rltr=14_14_25_seorl_m_1_0_0_0_0_0": {
+   "title": "RPA-Entwickler (m/w/d) - Robotic Process Automation (RPA)",
+   "company": "ADS Allgemeine Deutsche Steuerberatungsgesellschaft mbH",
+   "location": "Hamburg",
+   "source": "Stepstone",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Technischer-Produktbetreuer-m-w-d-Robotik-2nd-Level-Support-Bad-Oldesloe-Hako-GmbH--14748793-inline.html?rltr=18_18_25_seorl_m_0_0_0_0_1_0": {
+   "title": "Technischer Produktbetreuer (m/w/d) Robotik - 2nd Level Support",
+   "company": "Hako GmbH",
+   "location": "Bad Oldesloe",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Elektroniker-Mechatroniker-Automatisierungstechnik-m-w-d-Robotik-Instandhaltung-Aschau-am-Inn-Rheinmetall--14732877-inline.html?rltr=21_21_25_seorl_m_0_0_0_0_0_0": {
+   "title": "Elektroniker/Mechatroniker Automatisierungstechnik (m/w/d) - Robotik Instandhaltung",
+   "company": "Rheinmetall",
+   "location": "Aschau am Inn",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Softwareentwickler-Mobile-Robotik-w-m-d-Mnchen-Brunel-GmbH--14746871-inline.html?rltr=24_24_25_seorl_m_1_0_0_0_0_0": {
+   "title": "Softwareentwickler Mobile Robotik (w/m/d)",
+   "company": "Brunel GmbH",
+   "location": "München",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Servicetechniker-Robotik-Anlagenbau-Mechatronik-m-w-d-Ottendorf-Okrilla-IMS-Robotics-GmbH--14688364-inline.html?rltr=25_25_25_seorl_m_0_0_0_0_1_0": {
+   "title": "Servicetechniker - Robotik / Anlagenbau / Mechatronik (m/w/d)",
+   "company": "IMS Robotics GmbH",
+   "location": "Ottendorf-Okrilla",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--SPS-PLS-Robotik-Ingenieur-Techniker-m-w-d-Burgkirchen-a-d-Alz-cts-GmbH-competence-for-technical-solutions-competence-for-technical-solutions--14386419-inline.html?rltr=12_12_25_seorl_m_0_0_0_0_1_0": {
+   "title": "SPS /PLS / Robotik Ingenieur / Techniker (m/w/d)",
+   "company": "cts GmbH - competence for technical solutions competence for technical solutions",
+   "location": "Burgkirchen a.d. Alz",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--Software-Entwickler-m-w-d-AI-Robotics-Google-Cloud-Stuttgart-Sotec-Software-Entwicklungs-GmbH-Co-Mikrocomputertechnik-KG--14809344-inline.html?rltr=20_20_25_seorl_m_0_0_0_0_0_0": {
+   "title": "Software Entwickler (m/w/d) - AI, Robotics & Google Cloud",
+   "company": "Sotec, Software-Entwicklungs-GmbH & Co. Mikrocomputertechnik KG",
+   "location": "Stuttgart",
+   "source": "Stepstone",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.stepstone.de/jobs--RPA-Developer-m-w-d-Karlsruhe-BKK-family-Vorstand-Heinz-Werner-Stumpf--14784284-inline.html?rltr=23_23_25_seorl_m_0_0_0_0_0_0": {
+   "title": "RPA Developer (m/w/d)",
+   "company": "BKK family Vorstand. Heinz Werner Stumpf",
+   "location": "Karlsruhe",
+   "source": "Stepstone",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/basel-robotics-engineer-159347722": {
+   "title": "Robotics Engineer (m/f/d)",
+   "company": "Novartis AG",
+   "location": "Basel",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/meggen-robotic-software-engineer-159374848": {
+   "title": "Robotic Software Engineer (m/w/d)",
+   "company": "ROCKEN",
+   "location": "Meggen",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/meggen-robotic-software-engineer-159374869": {
+   "title": "Robotic Software Engineer (m/w/d)",
+   "company": "ROCKEN",
+   "location": "Meggen",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/meggen-robotic-software-engineer-159374834": {
+   "title": "Robotic Software Engineer (m/w/d)",
+   "company": "ROCKEN",
+   "location": "Meggen",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/lugano-ai-robotics-engineer-159400345": {
+   "title": "AI Robotics Engineer",
+   "company": "inspire AG",
+   "location": "Lugano",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/berlin-promovierte-wissenschaftliche-mitarbeiter-fachrichtung-robotik-informatik-elektrotechnik-vglb-159436025": {
+   "title": "Promovierte*r wissenschaftliche*r Mitarbeiter*in (m/w/d) der Fachrichtung Robotik, Informatik, Elektrotechnik oder vglb.",
+   "company": "BAM Bundesanstalt für Materialforschung und -prüfung",
+   "location": "Berlin",
+   "source": "Xing",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/zuerich-end-line-robotics-engineer-159400469": {
+   "title": "End-of-Line Robotics Engineer",
+   "company": "CDDS AG",
+   "location": "Zürich",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/pischelsdorf-der-steiermark-robotics-perception-engineer-159400779": {
+   "title": "Robotics Perception Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Pischelsdorf in der Steiermark",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/hamburg-digital-factory-specialist-industrial-flow-simulation-159416433": {
+   "title": "Digital Factory Specialist - Industrial Flow Simulation (d/m/w)",
+   "company": "SCOPE Engineering GmbH",
+   "location": "Hamburg",
+   "source": "Xing",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/genf-digital-innovation-engineer-159361480": {
+   "title": "Digital & Innovation Engineer",
+   "company": "GENEVE-WTC1(CHE)",
+   "location": "Genf",
+   "source": "Xing",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/hamburg-spezialist-digital-factory-industrial-flow-159339163": {
+   "title": "Spezialist für Digital Factory und Industrial Flow (m/w/d)",
+   "company": "engineering people GmbH",
+   "location": "Hamburg",
+   "source": "Xing",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/darmstadt-global-project-engineer-digital-transformation-ot-159355112": {
+   "title": "Global Project Engineer (m/w/d) Digital Transformation & OT",
+   "company": "Döhler Group",
+   "location": "Darmstadt",
+   "source": "Xing",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/muenchen-digital-solution-engineer-159364649": {
+   "title": "Digital Solution Engineer (m/w/d)",
+   "company": "Thüga Aktiengesellschaft",
+   "location": "München",
+   "source": "Xing",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/garching-mechatronics-development-engineer-159339056": {
+   "title": "Mechatronics Development Engineer (m/f/d)",
+   "company": "EASE",
+   "location": "Garching bei München",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/limburg-lahn-entwicklungsingenieur-mechatronik-159400301": {
+   "title": "Entwicklungsingenieur - Mechatronik (m/w/d)",
+   "company": "Harmonic Drive SE",
+   "location": "Limburg an der Lahn",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/boeblingen-production-support-engineer-159435885": {
+   "title": "Production Support Engineer (m/f/d)",
+   "company": "Advantest Europe GmbH",
+   "location": "Böblingen",
+   "source": "Xing",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/buchhorst-mechatroniker-159271333": {
+   "title": "Mechatroniker (m/w/d)",
+   "company": "MEWA Textil-Service SE & Co. Deutschland OHG, Standort Lauenburg",
+   "location": "Buchhorst",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/dresden-simulation-engineer-gn-nvidia-omniverse-159425067": {
+   "title": "Simulation Engineer (gn) NVIDIA Omniverse",
+   "company": "Instaffo GmbH",
+   "location": "Dresden",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/berlin-stellen-wiss-mitarbeiter-159404176": {
+   "title": "Stellen - Wiss. Mitarbeiter*in (d/m/w)",
+   "company": "Technische Universität Berlin",
+   "location": "Berlin",
+   "source": "Xing",
+   "fit": "DROP",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/muenchen-algorithms-simulation-development-engineer-159323821": {
+   "title": "Algorithms and Simulation Development Engineer (d/f/m)",
+   "company": "Airbus",
+   "location": "München",
+   "source": "Xing",
+   "fit": "MEDIUM",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/berlin-simulation-engineer-space-158371383": {
+   "title": "Simulation Engineer - Space",
+   "company": "Helsing",
+   "location": "Berlin",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/oberpfaffenhofen-ingenieur-ki-gestuetzte-systemdynamik-regelungstechnik-159293770": {
+   "title": "Ingenieur/in (w/m/d) - KI-gestützte Systemdynamik und Regelungstechnik",
+   "company": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+   "location": "Oberpfaffenhofen",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/pischelsdorf-der-steiermark-robot-learning-research-engineer-159400778": {
+   "title": "Robot Learning Research Engineer (f/m/x)",
+   "company": "Rosendahl Nextrom GmbH",
+   "location": "Pischelsdorf in der Steiermark",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
+  },
+  "https://www.xing.com/jobs/porta-westfalica-specialist-robotic-159389327": {
+   "title": "Specialist Robotic (m/w/d)",
+   "company": "PreZero Deutschland KG",
+   "location": "Porta Westfalica",
+   "source": "Xing",
+   "fit": "HIGH",
+   "first_seen": "2026-11-30",
+   "status": "new"
   }
  }
 }
